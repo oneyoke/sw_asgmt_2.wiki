@@ -18,7 +18,7 @@ What went well?
 - Writing tests and then solve them.
 
 What would you like to improve or do differently?  
-- Merging "the correct way" when there is conflict seems very complicated!
+- Merging "the correct way" when there is conflict seems very complicated! The best way should be the easiset (default) way.
 
 What surprised you?
 - Git's crappy merge.
