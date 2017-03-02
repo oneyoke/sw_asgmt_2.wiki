@@ -1,0 +1,14 @@
+Welcome to the sw_asgmt_2 wiki!
+
+## Brief discussion from task 9:
+What  was  your background  expertise  on  version  control  systems?   
+- Not so high. Some minor usage of Git during the autonomous systems course.
+
+What  tasks  were  easy?   
+- Finding substitution tools for python (instead of Java).
+
+Were  there  problems that were difficult to sort out?  
+- Some issue with access rights due to poor virtual environment configurations.
+
+What surprised you?  
+- How well Travis work out of the box
