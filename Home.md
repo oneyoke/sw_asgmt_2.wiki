@@ -15,10 +15,10 @@ What surprised you?
 
 ## Brief discussion from Iteration 2, task 8:
 What went well?  
-Writing tests and then solve them.
+- Writing tests and then solve them.
 
 What would you like to improve or do differently?  
-Merging "the correct way" when there is conflict seems very complicated!
+- Merging "the correct way" when there is conflict seems very complicated!
 
 What surprised you?
-Git's crappy merge.
+- Git's crappy merge.
