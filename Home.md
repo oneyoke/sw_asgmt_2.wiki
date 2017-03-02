@@ -22,3 +22,23 @@ What would you like to improve or do differently?
 
 What surprised you?
 - Git's crappy merge.
+
+The way we've tried:
+http://tech.novapost.fr/merging-the-right-way-en.html
+> Here is a recipe to replace some git checkout master && git pull origin master with merges in the right direction:
+```
+# We are working on master branch...
+git checkout master
+# Fetch changes from the remote.
+git fetch origin master
+# Place yourself on top of the fetched commits (special "FETCH_HEAD"
+# reference), in a new branch ("origin-head").
+git checkout --track -b origin-head FETCH_HEAD
+# Apply your changes on top of remote's... and resolve conflicts if any.
+git merge master
+# Now, let's come back to master. The merge should be fast-forward now.
+git checkout master
+git merge origin-head
+# And cleanup temporary merge branch.
+git branch -d origin-head
+```
