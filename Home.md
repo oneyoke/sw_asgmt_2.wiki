@@ -1,5 +1,10 @@
 Welcome to the sw_asgmt_2 wiki!
 
+## Members of the project
+Pavel Anistratov `oneyoke`  
+Erik Jakobsson `mrejster`  
+Victor Fors `victor-fors`  
+
 ## Brief discussion from Iteration 1, task 9:
 What  was  your background  expertise  on  version  control  systems?   
 - Not so high. Some minor usage of Git during the autonomous systems course.
