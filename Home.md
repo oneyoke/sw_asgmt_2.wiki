@@ -47,3 +47,34 @@ git merge origin-head
 # And cleanup temporary merge branch.
 git branch -d origin-head
 ```
+## Discussion from Iteration 3, task 1:
+### Is the code clean?
+Basically.  
+### Is there a need for larger refactorings?
+Not really, some minor cleanup maybe.  
+### Do you need to agree on some design issues or coding conventions?
+Spaces or tabs?
+Naming of variables, underscores or CamelCase?
+
+## Discussion from Iteration 3, task 4:
+### What went well?
+Branching and fixing bugs.
+
+### What would you like to improve or do differently?
+Understand squashing better. What's the difference between rebase-ing, squashing etc.? When are they to be used?
+  
+### What surprised you?
+How hard it is to keep a clean Network tree.
+
+## Discussion from Iteration 4, task 6:
+### What  is  your  general  opinion  on  the  assignment:   
+We thought it was a good way to learn Github and Travis functionality. The possibility to choose language also made it more useful in future research project. It was worthwhile, and a good level of difficulty.  
+
+### Extra tasks
+We did some investigation on merge and rebase.
+We also did start on iteration 2...
+
+### Suggestions for improving the task:
+Not really, we thought it was pretty good.
+
+We now consider the task done!
