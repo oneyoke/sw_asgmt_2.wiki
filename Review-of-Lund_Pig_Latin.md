@@ -1,4 +1,7 @@
 # Installing
-Not so easy to figure out what java was required to install. Java 7 didn't work, my ubuntu (14.04) needed special repops to install java 8.
+Not so easy to figure out what Java was required to install. Java 7 didn't work, my Ubuntu (14.04) needed special repos to install Java 8.
 
 After messing with versions and path, the build succeeded. After this, instructions were fine. 
+
+The program already had impressive functionality, handling input and out files etc. But we managed to add some crucial functionality regarding direct string inputs.
+
